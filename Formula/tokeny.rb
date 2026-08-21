@@ -5,20 +5,20 @@
 class Tokeny < Formula
   desc "Minimal TOTP generator from your Shell"
   homepage "https://github.com/zalopay-oss/tokeny"
-  version "1.0.3-rc-token-test-001"
+  version "1.0.4"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/zalopay-oss/tokeny/releases/download/v1.0.3-rc-token-test-001/tokeny_1.0.3-rc-token-test-001_macOS_x86_64.tar.gz"
-      sha256 "2fb6a7c2709acf233c9eff3274a3eadada02a3ee586d3d06fd7aa3fd2d2d762d"
+      url "https://github.com/zalopay-oss/tokeny/releases/download/v1.0.4/tokeny_1.0.4_macOS_x86_64.tar.gz"
+      sha256 "4cde772046e2cb49e6b1806c7b04162b565ca2cc7e6dd7befb1ac59c6c836f8c"
 
       define_method(:install) do
         bin.install "tokeny"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/zalopay-oss/tokeny/releases/download/v1.0.3-rc-token-test-001/tokeny_1.0.3-rc-token-test-001_macOS_arm64.tar.gz"
-      sha256 "f976e96d426321fc89ef52228137582fd646cad44f8b56baba06181bea523c44"
+      url "https://github.com/zalopay-oss/tokeny/releases/download/v1.0.4/tokeny_1.0.4_macOS_arm64.tar.gz"
+      sha256 "14b9ae8e6dc21e719b56f07d9ec22d727a7102846f631e63fc1051e799202cec"
 
       define_method(:install) do
         bin.install "tokeny"
@@ -28,8 +28,8 @@ class Tokeny < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/zalopay-oss/tokeny/releases/download/v1.0.3-rc-token-test-001/tokeny_1.0.3-rc-token-test-001_Linux_x86_64.tar.gz"
-      sha256 "f83b0824f22fe8da90647124a03114088190fc56fb2028f16c9eb514f596f335"
+      url "https://github.com/zalopay-oss/tokeny/releases/download/v1.0.4/tokeny_1.0.4_Linux_x86_64.tar.gz"
+      sha256 "07c3d2d8548eee72c9f1bdf596b421c92d6fe6f9de69f72841e927a239782c55"
       define_method(:install) do
         bin.install "tokeny"
       end
